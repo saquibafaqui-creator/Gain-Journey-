@@ -1,0 +1,6 @@
+{
+  "name": "Routine & Diet Tracker",
+  "description": "Track meals, hydration, food photo gallery, interactive notifications, and personalized 30-day life programs for salary growth, weight loss, and weight gain.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
